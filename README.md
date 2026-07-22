@@ -1,10 +1,10 @@
-# 🤖 Fusion RAG Doc Chat
+#  Fusion RAG Doc Chat
 
 ## Illusion-Resistant Document-Centric Conversational Framework using Fusion RAG
 
 ---
 
-# 1️⃣ Fusion RAG Doc Chat
+# 1️. Fusion RAG Doc Chat
 
 Fusion RAG Doc Chat is an advanced conversational AI framework designed
 to provide reliable, context-aware, and hallucination-resistant
@@ -17,12 +17,12 @@ techniques.
 
 ---
 
-# 2️⃣ Overview
+# 2️. Overview
 
 Fusion RAG Doc Chat combines multiple AI components to deliver
 trustworthy document-based conversations.
 
-## ⭐ Core Objectives
+##  Core Objectives
 
 • Reduce hallucinated AI responses\
 • Improve retrieval accuracy using fusion techniques\
@@ -30,7 +30,7 @@ trustworthy document-based conversations.
 • Enable interactive document chat\
 • Support scalable AI conversational systems
 
-## ⭐ Key Features
+##  Key Features
 
 ✅ Hybrid Fusion Retrieval\
 ✅ Document-Based Question Answering\
@@ -42,7 +42,7 @@ trustworthy document-based conversations.
 
 ---
 
-# 3️⃣ Demos
+# 3️. Demos
 
 Fusion RAG Doc Chat operates like an intelligent research assistant that
 retrieves and verifies information before generating responses.
@@ -62,7 +62,7 @@ https://github.com/user-attachments/assets/9e55854f-cdd3-491a-9c06-a8d5605a5d2c
 
 
 
-## 🔍 Workflow Demonstration
+##  Workflow Demonstration
 
 1.  User uploads document\
 2.  Query is analyzed and expanded\
@@ -75,7 +75,7 @@ https://github.com/user-attachments/assets/9e55854f-cdd3-491a-9c06-a8d5605a5d2c
 
 ---
 
-# 4️⃣ Project Structure
+# 4️. Project Structure
 
     FusionRAG-DocChat/
     │
@@ -93,7 +93,7 @@ https://github.com/user-attachments/assets/9e55854f-cdd3-491a-9c06-a8d5605a5d2c
 
 ---
 
-# 5️⃣ Run Locally
+# 5️. Run Locally
 
     git clone https://github.com/tarun5408/fusion_rag.git
     cd FusionRAG-DocChat
@@ -104,9 +104,9 @@ https://github.com/user-attachments/assets/9e55854f-cdd3-491a-9c06-a8d5605a5d2c
 
 ---
 
-# 6️⃣ Deployment Guide
+# 6️. Deployment Guide
 
-### 1️⃣ Hugging Face Spaces  
+### 1️. Hugging Face Spaces  
 - Go to **[Hugging Face Spaces](https://huggingface.co/spaces)**  
 - Create a *New Space* → choose *Streamlit SDK*  
 - Upload or push your project folder code (app.project.py, requirements.txt)  
@@ -115,7 +115,7 @@ https://github.com/user-attachments/assets/9e55854f-cdd3-491a-9c06-a8d5605a5d2c
   bash:
   streamlit run app.project.py
   
-### 2️⃣ Streamlit Cloud  
+### 2️. Streamlit Cloud  
 - Sign in at **[Streamlit Cloud](https://streamlit.io/cloud)**  
 - Create a *New App*  
 - Connect your GitHub repo and select the project folder (app.project.py)  
@@ -153,7 +153,7 @@ https://github.com/user-attachments/assets/9e55854f-cdd3-491a-9c06-a8d5605a5d2c
   
       streamlit run appProject.py
 
-# 7️⃣ Tech Stack
+# 7️. Tech Stack
 
 • Python 3.9+\
 • LangChain\
@@ -164,7 +164,7 @@ https://github.com/user-attachments/assets/9e55854f-cdd3-491a-9c06-a8d5605a5d2c
 
 ---
 
-# 8️⃣ Conclusion
+# 8️. Conclusion
 
 Fusion RAG Doc Chat introduces an advanced conversational AI framework
 that improves response reliability by combining multi-retrieval fusion,
